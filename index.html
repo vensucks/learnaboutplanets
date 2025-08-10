@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Planet News — Interactive 3D Menu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Planet News</h1>
+      <p>Select a planet to see the latest discoveries & news</p>
+    </header>
+
+    <main>
+      <div id="canvas-container"></div>
+      <aside id="panel">
+        <div id="selected">Click a planet</div>
+        <div id="articles"></div>
+      </aside>
+    </main>
+
+    <footer>
+      <small>Template: Add your NewsAPI key in <code>script.js</code> (API: https://newsapi.org).</small>
+    </footer>
+  </div>
+
+  <!-- Three.js from CDN -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
