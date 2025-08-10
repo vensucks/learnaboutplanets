@@ -1,0 +1,42 @@
+{
+  "Mercury": {
+    "mass": "3.30e23 kg",
+    "radius": "2,439.7 km",
+    "distance_from_sun": "57.9 million km"
+  },
+  "Venus": {
+    "mass": "4.87e24 kg",
+    "radius": "6,051.8 km",
+    "distance_from_sun": "108.2 million km"
+  },
+  "Earth": {
+    "mass": "5.97e24 kg",
+    "radius": "6,371 km",
+    "distance_from_sun": "149.6 million km"
+  },
+  "Mars": {
+    "mass": "6.42e23 kg",
+    "radius": "3,389.5 km",
+    "distance_from_sun": "227.9 million km"
+  },
+  "Jupiter": {
+    "mass": "1.90e27 kg",
+    "radius": "69,911 km",
+    "distance_from_sun": "778.5 million km"
+  },
+  "Saturn": {
+    "mass": "5.68e26 kg",
+    "radius": "58,232 km",
+    "distance_from_sun": "1.43 billion km"
+  },
+  "Uranus": {
+    "mass": "8.68e25 kg",
+    "radius": "25,362 km",
+    "distance_from_sun": "2.87 billion km"
+  },
+  "Neptune": {
+    "mass": "1.02e26 kg",
+    "radius": "24,622 km",
+    "distance_from_sun": "4.50 billion km"
+  }
+}

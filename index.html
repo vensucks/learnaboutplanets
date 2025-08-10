@@ -3,30 +3,32 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Planet News — Interactive 3D Menu</title>
+  <title>Learn About Planets</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div id="app">
     <header>
-      <h1>Planet News</h1>
-      <p>Select a planet to see the latest discoveries & news</p>
+      <h1>Learn About Planets</h1>
+      <p class="subtitle">Click a planet to see recent discoveries and basic facts.</p>
     </header>
 
     <main>
-      <div id="canvas-container"></div>
-      <aside id="panel">
-        <div id="selected">Click a planet</div>
+      <div id="canvas-container" aria-label="3D planets canvas"></div>
+      <aside id="panel" aria-live="polite">
+        <div id="selected">No planet selected</div>
+        <div id="info"></div>
+        <h3>Latest articles</h3>
         <div id="articles"></div>
+        <div id="notes" class="notes"></div>
       </aside>
     </main>
 
     <footer>
-      <small>Template: Add your NewsAPI key in <code>script.js</code> (API: https://newsapi.org).</small>
+      <small>Deployed with Netlify functions for secure NewsAPI proxy. See README for setup.</small>
     </footer>
   </div>
 
-  <!-- Three.js from CDN -->
   <script type="module" src="script.js"></script>
 </body>
 </html>
